@@ -1,0 +1,7 @@
+time,dataset,model,NDCG@10,MAP@10,Recall@10,P@10,Recall@100,NDCG@100
+2026-11-25 23:02,scifact,scifact-splade,0.70928,0.6664,0.824,0.09333,0.92367,0.73029
+2026-11-25 23:06,scifact,scifact-colbert,0.69585,0.65523,0.80456,0.09067,0.92867,0.72198
+2026-11-25 23:07,scifact,scifact-all-MiniLM-L6-v2,0.64508,0.59593,0.78333,0.08833,0.925,0.67665
+2026-11-25 23:11,scifact,scifact-all-MiniLM-L6-v2-token-embeddings,0.70724,0.66617,0.82067,0.09267,0.931,0.73102
+2026-11-25 23:11,scifact,scifact-BAAI-bge-small-en,0.68213,0.63403,0.81856,0.09267,0.93333,0.70695
+2026-11-25 23:17,scifact,scifact-BAAI-bge-small-en-token-embeddings,0.73696,0.692,0.86533,0.098,0.96333,0.75882

@@ -1,0 +1,5 @@
+patent validation select 5000:
+python examples\retrieval\search\p2p_to_beir.py datasets\paecter_validation_data\split_validation.jsonl --name paecter-validation --max-queries 5000
+
+python examples/retrieval/search/p2p_to_beir.py datasets/paecter_validation_data/split_test.jsonl
+python examples/retrieval/search/p2p_to_beir.py datasets/paecter_validation_data/patents_to_publications.jsonl --name patents-to-publications --papers
